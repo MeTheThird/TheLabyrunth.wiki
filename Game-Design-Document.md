@@ -38,7 +38,7 @@ Upgrades screen (After MVP)
 Level Select Screen
 Gameplay Screen
 #### Controls/Input
-Swipe up to have gravity pull the character up
+Swipe up to have gravity pull the character up, swipe down to have gravity pull the character down, swipe right to be able to phase through any objects for a limited amount of time, swipe left to rewind time for everything, including the character, swipe left while holding down the right side of the screen with the other hand to rewind time for everything, excluding the character (There is a limit on how far back one can rewind)
 #### Classes/SKS
 * Classes
   * [list classes needed and some basic information about required implementation]
