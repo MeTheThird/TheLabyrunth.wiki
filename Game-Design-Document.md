@@ -54,7 +54,8 @@ Swipe up to have gravity pull the character up, swipe down to have gravity pull 
 
 #### Week 1
 _planning your game_
-
+* Make Level 1 Scene (1 day)
+* 
 #### Week 2
 _finishing a playable build_
 * [goals for the week, should be finishing a playable game]
