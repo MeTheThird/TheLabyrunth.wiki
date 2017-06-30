@@ -53,8 +53,7 @@ Swipe up to have gravity pull the character up, swipe down to have gravity pull 
 [The overall milestones of first playable build, core gameplay, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your game_
-* [goals for the week]
+_planning your game_
 
 #### Week 2
 _finishing a playable build_
