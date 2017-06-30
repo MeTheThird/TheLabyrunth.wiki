@@ -33,11 +33,12 @@ A typical level would last around 2~4 minutes, and there would be numerous obsta
 ### Technical
 
 #### Scenes
-* [list the different scenes/screens used in the game]
-
+Main Menu (After MVP)
+Upgrades screen (After MVP)
+Level Select Screen
+Gameplay Screen
 #### Controls/Input
-[describe the control scheme used in the game]
-
+Swipe up to have gravity pull the character up
 #### Classes/SKS
 * Classes
   * [list classes needed and some basic information about required implementation]
