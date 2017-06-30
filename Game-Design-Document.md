@@ -25,6 +25,7 @@ The goal of the game is to escape The Lab, so that they cannot enslave you. Use 
 In the game you can reverse gravity, phase through objects, and rewind time. When you rewind time, you have a choice as to whether or not you rewind yourself, as well. Both phasing through objects and rewinding time are tiring, and you must rest before you can use it again.
 #### Level Design
 A typical level would last around 2~4 minutes, and there would be numerous obstacles
+
 [Back to top ^](#)
 
 ---
