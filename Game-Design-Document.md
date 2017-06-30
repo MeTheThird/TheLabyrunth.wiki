@@ -69,11 +69,12 @@ _finishing a playable build_
 * Add upgrade system and currency (3 days)
 
 #### Week 4
-* 
+* Find Art (4 days)
+* Play test
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Play test
 
 #### Week 6
 _submitting to the App Store_
