@@ -24,6 +24,7 @@ The goal of the game is to escape The Lab, so that they cannot enslave you. Use 
 #### Gameplay Mechanics
 In the game you can reverse gravity, phase through objects, and rewind time. When you rewind time, you have a choice as to whether or not you rewind yourself, as well. Both phasing through objects and rewinding time are tiring, and you must rest before you can use it again.
 #### Level Design
+All levels are finite runners.
 A typical level would last around 2~4 minutes, and there would be numerous obstacles that would require using all 3 powers to pass. Some obstacles will be immune to shifts in gravity and/or time travel, but all can be phased through.
 
 [Back to top ^](#)
@@ -55,16 +56,20 @@ Swipe up to have gravity pull the character up, swipe down to have gravity pull 
 #### Week 1
 _planning your game_
 * Make Level 1 Scene (1 day)
-* 
+* Make GameScene Class code - without swipe controls (2 days)
+* Make GameScene swipe controls (2 days this week)
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+* Make GameScene swipe controls and cool downs for abilities (1 day this week)
+* Make the tutorial (3 days)
+* Play test and record feedback (1 day)
 
 #### Week 3
-* [goals for the week]
+* Improve based on feedback (2 days)
+* Add upgrade system and currency (3 days)
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
+* 
 
 #### Week 5
 _starting the polish_
@@ -72,6 +77,9 @@ _starting the polish_
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* App Name = The Lab-runyth
+* App Icon & Description (1 day)
+* Screenshots
+* Shipping to the App Store
 
 [Back to top ^](#)
