@@ -22,10 +22,9 @@
 #### Objective
 The goal of the game is to escape The Lab, so that they cannot enslave you. Use your powers to reverse gravity, phase through objects, and rewind time to navigate through challenging levels and escape the sinister clutches of The Lab.
 #### Gameplay Mechanics
-In the game you can reverse gravity, phase through objects, and rewind time. When you rewind time, you have a choice as to whether or not you rewind yourself, as well. Both phasing through objects and rewinding time are tiring, and you must rest before you can use it again.
+In the game you can reverse gravity, phase through objects, and rewind time. When you rewind time, you have a choice as to whether or not you rewind yourself, as well. Both phasing through objects and rewinding time are tiring, and you must rest before you can use it again (cooldowns).
 #### Level Design
-All levels are finite runners.
-A typical level would last around 1~2 minutes, and there would be numerous obstacles that would require using all 3 powers to pass. Some obstacles will be immune to shifts in gravity and/or time travel, but all can be phased through. This is sort of like geometry dash.
+All levels are finite runners. Some levels can be previewed in their entirety before playing, and the hero can slow down time in other levels in order to assess, plan moves, and execute those moves. A typical level would last around 1~2 minutes, and there would be numerous obstacles that would require using all 3 powers to pass. Some obstacles will be immune to shifts in gravity and/or time travel, but all can be phased through. This is sort of like geometry dash.
 
 [Back to top ^](#)
 
@@ -70,7 +69,9 @@ _finishing a playable build_
 
 #### Week 3
 * Improve based on feedback (2 days)
-* Add upgrade system and currency (3 days)
+* Add currency (1 day)
+* Add phase upgrade and reverse gravity upgrade (1 day)
+* Add time reversal upgrade (1 day)
 
 #### Week 4
 * Find Art for Hero with animations (1 day)
