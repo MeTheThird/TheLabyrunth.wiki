@@ -64,7 +64,8 @@ _planning your game_
 _finishing a playable build_
 * Implement time reversal (1 day)
 * Make cool downs for abilities (1 day)
-* Make the tutorial (2 days)
+* Make the new-player tutorial (1 day)
+* Make the new-object tutorial (1 day)
 * Play test and record feedback (1 day)
 
 #### Week 3
