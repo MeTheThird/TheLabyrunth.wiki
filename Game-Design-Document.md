@@ -56,12 +56,15 @@ Swipe up to have gravity pull the character up, swipe down to have gravity pull 
 #### Week 1
 _planning your game_
 * Make Level 1 Scene (1 day)
-* Make GameScene Class code - without swipe controls (2 days)
-* Make GameScene swipe controls (2 days this week)
+* Make basic GameScene Class code (1 day)
+* Set up physics and collisions (1 day)
+* Implement control scheme (1 day)
+* Implement gravity reversal and phasing through objects (1 day)
 #### Week 2
 _finishing a playable build_
-* Make GameScene swipe controls and cool downs for abilities (1 day this week)
-* Make the tutorial (3 days)
+* Implement time reversal (1 day)
+* Make cool downs for abilities (1 day)
+* Make the tutorial (2 days)
 * Play test and record feedback (1 day)
 
 #### Week 3
@@ -69,7 +72,9 @@ _finishing a playable build_
 * Add upgrade system and currency (3 days)
 
 #### Week 4
-* Find Art (4 days)
+* Find Art for Hero with animations (1 day)
+* Find art for background(s) (1 day)
+* Find art for obstacles (1 day)
 * Play test
 
 #### Week 5
