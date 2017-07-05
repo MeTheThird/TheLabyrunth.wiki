@@ -63,12 +63,13 @@ _planning your game_
 _finishing a playable build_
 * Implement time reversal (1 day)
 * Make cool downs for abilities (1 day)
+* Make 5 more levels (1 day)
 * Make the new-player tutorial (1 day)
 * Make the new-object tutorial (1 day)
-* Play test and record feedback (1 day)
 
 #### Week 3
-* Improve based on feedback (2 days)
+* Play test and record feedback (1 day)
+* Improve based on feedback (1 day)
 * Add currency (1 day)
 * Add phase upgrade and reverse gravity upgrade (1 day)
 * Add time reversal upgrade (1 day)
@@ -77,6 +78,7 @@ _finishing a playable build_
 * Find Art for Hero with animations (1 day)
 * Find art for background(s) (1 day)
 * Find art for obstacles (1 day)
+* Create 10 more levels (2 days)
 * Play test
 
 #### Week 5
