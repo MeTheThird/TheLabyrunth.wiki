@@ -22,7 +22,7 @@
 #### Objective
 The goal of the game is to escape The Lab, so that they cannot enslave you. Use your powers to reverse gravity, phase through objects, and rewind time to navigate through challenging levels and escape the sinister clutches of The Lab.
 #### Gameplay Mechanics
-In the game you can reverse gravity, phase through objects for a limited amount of time, and rewind time, but you can only go back to a certain point in time. When you rewind time, you have a choice as to whether or not you rewind yourself, as well. You can rewind time and revive yourself within one second of death. Both phasing through objects and rewinding time are tiring, and you must rest before you can use it again (cooldowns).
+In the game you can reverse gravity, phase through objects for a limited amount of time, and rewind time, but you can only go back to a certain point in time. When you rewind time, you have a choice as to whether or not you rewind yourself, as well. You can rewind time and revive yourself within one second of death, if cooldowns permit. Both phasing through objects and rewinding time are tiring, and you must rest before you can use it again (cooldowns).
 
 Obstacles:
 * anchored, chained, and non-anchored or chained "touch me you die" blocks
