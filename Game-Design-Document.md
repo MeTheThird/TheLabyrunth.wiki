@@ -43,6 +43,12 @@ Obstacles:
 * areas that increase/decrease speed
 
     player interaction: adjust timing
+* Areas that slow down time
+
+    player interaction: evaluate the obstacles that are coming, and react
+* Levels that can be previewed beforehand
+
+    player interaction: plan out every move according to powers and cooldowns
 #### Level Design
 All levels are finite runners. Some levels can be previewed in their entirety before playing, and the hero can slow down time in other levels in order to assess, plan moves, and execute those moves. A typical level would last around 1~2 minutes, and there would be numerous obstacles that would require using all 3 powers to pass. Some obstacles will be immune to shifts in gravity and/or time travel, but all can be phased through. This is sort of like geometry dash.
 
