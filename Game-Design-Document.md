@@ -25,7 +25,8 @@ The goal of the game is to escape The Lab, so that they cannot enslave you. Use 
 In the game you can reverse gravity, phase through objects for a limited amount of time, and rewind time, but you can only go back to a certain point in time. When you rewind time, you have a choice as to whether or not you rewind yourself, as well. Both phasing through objects and rewinding time are tiring, and you must rest before you can use it again (cooldowns).
 
 Obstacles:
-* anchored, chained, and non-anchored or chained "touch me you die" blocks 
+* anchored, chained, and non-anchored or chained "touch me you die" blocks
+
     (player interaction: Gravity reversal to avoid)
 * enemies that shoot bullets with a gun (some don't have guns, some are immune to time reversal and/or gravity reversal)
 * walls
