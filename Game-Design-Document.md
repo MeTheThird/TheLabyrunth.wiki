@@ -80,15 +80,13 @@ Swipe up to have gravity pull the character up, swipe down to have gravity pull 
 
 #### Week 1
 _planning your game_
-* Make Level 1 Scene (1 day)
-* Make basic GameScene Class code (1 day)
-* Set up physics and collisions (1 day)
-* Implement control scheme (1 day)
-* Implement gravity reversal and phasing through objects (1 day)
+* Make Level 1 Scene
+* Make GameScene code - all controls with cooldowns
+* display cooldowns on-screen
+* Make Level 2 chain spikes
 #### Week 2
 _finishing a playable build_
-* Implement time reversal (1 day)
-* Make cool downs for abilities (1 day)
+* Make evil scientists work (1 day)
 * Make 5 more levels (1 day)
 * Make the new-player tutorial (1 day)
 * Make the new-object tutorial (1 day)
