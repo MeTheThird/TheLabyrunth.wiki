@@ -92,9 +92,8 @@ _finishing a playable build_
 #### Week 3
 * Play test and record feedback (1 day)
 * Improve based on feedback (1 day)
-* Add currency (1 day)
-* Add phase upgrade and reverse gravity upgrade (1 day)
-* Add time reversal upgrade (1 day)
+* Add currency (2 days)
+* Add phase upgrade and time reversal upgrade (1 day)
 
 #### Week 4
 * Find Art for Hero with animations (1 day)
