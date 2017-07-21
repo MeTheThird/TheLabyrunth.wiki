@@ -88,9 +88,7 @@ _planning your game_
 _finishing a playable build_
 * Make evil scientists work (1 day)
 * Make 5 more levels (1 day)
-* Make the new-player tutorial (1 day)
-* Make the new-object tutorial (1 day)
-
+* Make the tutorial (2 days)
 #### Week 3
 * Play test and record feedback (1 day)
 * Improve based on feedback (1 day)
