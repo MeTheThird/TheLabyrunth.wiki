@@ -92,7 +92,7 @@ _finishing a playable build_
 #### Week 3
 * Add currency (1 day)
 * Implement saving whether or not a level was beaten, and lock/unlock levels accordingly (use plist) (2 days)
-* Improve game navigation - navigating through the levels (1 day)
+* Improve game navigation - navigating through the levels AND make a navigation tutorial/Shop intro (1 day)
 * Implement analytics using Fabric Answers (1 day)
 
 #### Week 4
