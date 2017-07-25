@@ -90,10 +90,9 @@ _finishing a playable build_
 * Make 5 more levels (1 day)
 * Make the tutorial (2 days)
 #### Week 3
-* Play test and record feedback (1 day)
-* Improve based on feedback (1 day)
-* Add currency (2 days)
-* Add phase upgrade and time reversal upgrade (1 day)
+* Add currency (1 day)
+* Implement saving whether or not a level was beaten, and lock/unlock levels accordingly (use plist) (2 days)
+* Improve game navigation - navigating through the levels
 
 #### Week 4
 * Find Art for Hero with animations (1 day)
