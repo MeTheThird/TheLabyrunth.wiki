@@ -93,7 +93,7 @@ _finishing a playable build_
 * Add currency (1 day)
 * Implement saving whether or not a level was beaten, and lock/unlock levels accordingly (use plist) (2 days)
 * Improve game navigation - navigating through the levels AND make a navigation tutorial/Shop intro (1 day)
-* Implement analytics using Fabric Answers (1 day)
+* Implement analytics using Fabric Answers and Random treasure chests (1 day)
 
 #### Week 4
 * Find Art for Hero with animations (1 day)
