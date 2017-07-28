@@ -94,6 +94,7 @@ _finishing a playable build_
 * Implement saving whether or not a level was beaten, and lock/unlock levels accordingly (use plist) (2 days)
 * Improve game navigation - navigating through the levels AND make a navigation tutorial/Shop intro (1 day)
 * Implement analytics using Fabric Answers and Random treasure chests (1 day)
+* Lower base gravity to balance flying mid-air, nerf level 8 by splitting it up into 2 levels (1 day)
 
 #### Week 4
 * Find Art for Hero with animations (1 day)
