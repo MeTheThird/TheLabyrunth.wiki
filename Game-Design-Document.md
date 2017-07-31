@@ -94,7 +94,7 @@ _finishing a playable build_
 * Implement saving whether or not a level was beaten, and lock/unlock levels accordingly (use plist) (2 days)
 * Improve game navigation - navigating through the levels AND make a navigation tutorial/Shop intro (1 day)
 * Implement analytics using Fabric Answers and Random treasure chests (1 day)
-* Lower base gravity to balance flying mid-air, nerf level 8 by lowering gravity, add level number when playing/previewing level, while previewing, put moving block inside view, arrow on top with direction of movement, add increase/decrease speed sections, and add a shop button and/or back button that leads to the level select screen after beating a level, roll animation when phasing (1 day)
+* Lower base gravity to balance flying mid-air, nerf level 8 by lowering gravity, add level number when playing/previewing level, while previewing, put moving block inside view, arrow on top with direction of movement, add increase/decrease speed sections, and add a shop button and/or back button that leads to the level select screen after beating a level, roll animation when phasing, move resume button with other buttons (1 day)
 
 #### Week 4
 * Find Art for Hero with animations (1 day)
